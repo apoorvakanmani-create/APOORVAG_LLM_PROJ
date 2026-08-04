@@ -1,0 +1,88 @@
+{
+  "chapter_number": 4,
+  "generator_model": "Qwen/Qwen2-VL-2B-Instruct",
+  "counts": {
+    "mcq": 2,
+    "short_answer": 1,
+    "flashcard": 1,
+    "diagram": 1
+  },
+  "dropped": 0,
+  "items": [
+    {
+      "kind": "mcq",
+      "question": "Can we take the steel balls out of the maze by moving a magnet below the cardboard tray?",
+      "answer": "Yes",
+      "difficulty": "medium",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Observations', pages 11-12",
+      "options": [
+        "No",
+        "Yes",
+        "We can take the steel balls out of the maze by moving a magnet below the cardboard tray.",
+        "We can take the steel balls out of the maze by moving a magnet below the cardboard tray."
+      ],
+      "source_section": "Observations",
+      "image_path": null
+    },
+    {
+      "kind": "mcq",
+      "question": "What happens when a magnet is brought closer to a compass needle?",
+      "answer": "The compass needle moves away.",
+      "difficulty": "easy",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Activity 4.6: Let us experiment', pages 9-10",
+      "options": [
+        "The compass needle moves away.",
+        "The compass needle moves closer.",
+        "The compass needle does not move.",
+        "The compass needle does not move."
+      ],
+      "source_section": "Activity 4.6: Let us experiment",
+      "image_path": null
+    },
+    {
+      "kind": "short_answer",
+      "question": "Can we take the steel balls out of the maze by moving a magnet below the cardboard tray?",
+      "answer": "No, we cannot take the steel balls out of the maze by moving a magnet below the cardboard tray. The steel balls are stuck in the maze and cannot be moved by a magnet.",
+      "difficulty": "medium",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Observations', pages 11-12",
+      "options": [],
+      "source_section": "Observations",
+      "image_path": null
+    },
+    {
+      "kind": "flashcard",
+      "question": "What is a magnetic compass?",
+      "answer": "A device used to find directions by using a magnet.",
+      "difficulty": "medium",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Exploring Magnets', page 1",
+      "options": [],
+      "source_section": "Exploring Magnets",
+      "image_path": null
+    },
+    {
+      "kind": "short_answer",
+      "question": "What is the difference between a bar magnet and a heap of paper clips?",
+      "answer": "A bar magnet is a long, narrow piece of metal with a north pole and a south pole. A heap of paper clips is a collection of small, colorful paper clips. The bar magnet and the heap of paper clips are different because they are made of different materials and have different shapes and sizes.",
+      "difficulty": "easy",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "figure",
+      "source_citation": "Chapter 4: Exploring Magnets, figure on page 15",
+      "options": [],
+      "source_section": null,
+      "image_path": "data/extracted_images/science/ch4_p15_img191.jpeg"
+    }
+  ]
+}

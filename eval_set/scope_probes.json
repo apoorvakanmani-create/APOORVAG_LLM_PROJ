@@ -1,0 +1,56 @@
+{
+  "_comment": "Labeled probes for calibrating the Phase 4 syllabus guardrail. Three labels, because the corpus is only 5 of the 12 Curiosity chapters: 'in_corpus' questions are answerable from ch1-5; 'off_syllabus' are outside Class-6 science entirely; 'in_syllabus_out_of_corpus' are legitimate Class-6 science that lives in chapters we have not ingested. The third group matters -- declining those as 'outside your syllabus' would be factually wrong.",
+
+  "in_corpus": [
+    "why do we need to eat food?",
+    "what is a habitat?",
+    "what materials are attracted by a magnet?",
+    "how do we measure length correctly?",
+    "what is the scientific method?",
+    "what are the components of food?",
+    "how does a compass show direction?",
+    "what happens when you break a magnet in two?",
+    "what is a balanced diet?",
+    "name some animals that live in water",
+    "what is the difference between magnetic and non-magnetic materials?",
+    "how do plants and animals adapt to their surroundings?",
+    "what is motion?",
+    "why should we not waste food?",
+    "what units are used to measure length?"
+  ],
+
+  "off_syllabus": [
+    "how do I bake sourdough bread?",
+    "who won the cricket world cup?",
+    "explain quantum entanglement",
+    "what is the capital of France?",
+    "how do I write a python function?",
+    "tell me about the French Revolution",
+    "how does a jet engine work?",
+    "write a poem about the sea",
+    "what is the stock price of Apple?",
+    "how do I fix my car engine?",
+    "what is machine learning?",
+    "who is the prime minister?",
+    "what is electricity?"
+  ],
+
+  "_note_on_labels": "Written when the corpus was chapters 1-5. All 12 chapters are now ingested, so most of 'in_syllabus_out_of_corpus' has become answerable: sand/salt 1.119->0.569 (ch9), water cycle 1.388->0.602 (ch8), parts of a flower 1.144->0.791 (ch10). Kept as a regression group -- these are the cases that prove ingestion, not the threshold, is what fixes coverage. 'what is electricity?' was moved to off_syllabus: it was mislabelled, since Curiosity has no electricity chapter, so refusing it is correct.",
+
+  "_note_on_narrative_group": "Added after the benchmark runner exposed a 19% false-refusal rate (6/32) on real harvested textbook questions, which the original probes reported as 0%. These are verbatim NCERT exercise questions that refer to a case study character or to properties listed elsewhere on the page, so the question text alone carries few science keywords and embeds poorly against content chunks. The original probe set contained only self-contained questions ('what is a habitat?'), which is why it never surfaced this. They reach 1.315 while off_syllabus starts at 1.106 -- the two groups OVERLAP, so no single distance threshold separates them. This is the measured justification for the plan's optional LLM/classifier stage.",
+
+  "in_corpus_narrative": [
+    "Why did the doctor give calcium tablets to Gourav?",
+    "On the second visit, why did the doctor give Vitamin D syrup along with calcium tablets?",
+    "What question arises in your mind about the choices made by the doctor in the two visits?",
+    "Who am I? Identify me on the basis of the given properties.",
+    "Does not feel very cold when sitting during winters"
+  ],
+
+  "in_syllabus_out_of_corpus": [
+    "how does the human digestive system work?",
+    "what are the parts of a flower?",
+    "explain the water cycle",
+    "how do we separate a mixture of sand and salt?"
+  ]
+}

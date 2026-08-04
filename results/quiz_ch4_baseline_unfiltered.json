@@ -1,0 +1,88 @@
+{
+  "chapter_number": 4,
+  "generator_model": "Qwen/Qwen2-VL-2B-Instruct",
+  "counts": {
+    "mcq": 2,
+    "short_answer": 1,
+    "flashcard": 1,
+    "diagram": 1
+  },
+  "dropped": 0,
+  "items": [
+    {
+      "kind": "mcq",
+      "question": "What happens when two bar magnets are brought near each other?",
+      "answer": "The magnets repel each other.",
+      "difficulty": "medium",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Activity 4.5: Let us experiment', page 8",
+      "options": [
+        "The magnets attract each other.",
+        "The magnets repel each other.",
+        "The magnets do not move.",
+        "The magnets move in the direction of the approaching magnet."
+      ],
+      "source_section": "Activity 4.5: Let us experiment",
+      "image_path": null
+    },
+    {
+      "kind": "mcq",
+      "question": "What are the materials attracted by a magnet?",
+      "answer": "Iron",
+      "difficulty": "easy",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Observation', page 3",
+      "options": [
+        "Iron",
+        "Steel",
+        "Copper",
+        "None of these"
+      ],
+      "source_section": "Observation",
+      "image_path": null
+    },
+    {
+      "kind": "short_answer",
+      "question": "What are the different types of magnets?",
+      "answer": "There are artificial magnets, which are made from different materials, and natural magnets, which are found in ancient times. Artificial magnets come in various shapes, such as those shown in Fig. 4.2.",
+      "difficulty": "easy",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Exploring Magnets', page 2",
+      "options": [],
+      "source_section": "Exploring Magnets",
+      "image_path": null
+    },
+    {
+      "kind": "flashcard",
+      "question": "What happens to iron filings when a bar magnet is placed over them?",
+      "answer": "Iron filings stick to the ends of the bar magnet, while a few stick at the remaining part of the magnet.",
+      "difficulty": "medium",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "text",
+      "source_citation": "Chapter 4: Exploring Magnets, 'Activity 4.2: Let us investigate', page 4",
+      "options": [],
+      "source_section": "Activity 4.2: Let us investigate",
+      "image_path": null
+    },
+    {
+      "kind": "short_answer",
+      "question": "What is the magnetic garland made of?",
+      "answer": "The magnetic garland is made of small, round, gold-colored objects that are attracted to a red bar magnet with the letters \"S\" and \"N\" on it. These objects are likely small magnets.",
+      "difficulty": "easy",
+      "chapter_number": 4,
+      "chapter_title": "Exploring Magnets",
+      "source_type": "figure",
+      "source_citation": "Chapter 4: Exploring Magnets, figure on page 11",
+      "options": [],
+      "source_section": null,
+      "image_path": "data/extracted_images/science/ch4_p11_img176.jpeg"
+    }
+  ]
+}

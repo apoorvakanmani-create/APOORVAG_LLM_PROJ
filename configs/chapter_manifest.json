@@ -1,0 +1,71 @@
+{
+  "_comment": "NCERT distributes one PDF per chapter, so each chapter carries its own pdf_path. page_start/page_end are optional 1-indexed inclusive bounds; omit them to use the whole file, which is the normal case for a per-chapter PDF. A subject-level pdf_path may still be given as a fallback for a single combined book. Titles were read from each PDF's large-font heading, not guessed.",
+  "science": {
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "chapter_title": "The Wonderful World of Science",
+        "pdf_path": "data/raw_pdfs/science_ch1.pdf"
+      },
+      {
+        "chapter_number": 2,
+        "chapter_title": "Diversity in the Living World",
+        "pdf_path": "data/raw_pdfs/science_ch2.pdf"
+      },
+      {
+        "chapter_number": 3,
+        "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+        "pdf_path": "data/raw_pdfs/science_ch3.pdf"
+      },
+      {
+        "chapter_number": 4,
+        "chapter_title": "Exploring Magnets",
+        "pdf_path": "data/raw_pdfs/science_ch4.pdf"
+      },
+      {
+        "chapter_number": 5,
+        "chapter_title": "Measurement of Length and Motion",
+        "pdf_path": "data/raw_pdfs/science_ch5.pdf"
+      },
+      {
+        "chapter_number": 6,
+        "chapter_title": "Materials Around Us",
+        "pdf_path": "data/raw_pdfs/science_ch6.pdf"
+      },
+      {
+        "chapter_number": 7,
+        "chapter_title": "Temperature and its Measurement",
+        "pdf_path": "data/raw_pdfs/science_ch7.pdf"
+      },
+      {
+        "chapter_number": 8,
+        "chapter_title": "A Journey through States of Water",
+        "pdf_path": "data/raw_pdfs/science_ch8.pdf"
+      },
+      {
+        "chapter_number": 9,
+        "chapter_title": "Methods of Separation in Everyday Life",
+        "pdf_path": "data/raw_pdfs/science_ch9.pdf"
+      },
+      {
+        "chapter_number": 10,
+        "chapter_title": "Living Creatures: Exploring their Characteristics",
+        "pdf_path": "data/raw_pdfs/science_ch10.pdf"
+      },
+      {
+        "chapter_number": 11,
+        "chapter_title": "Nature's Treasures",
+        "pdf_path": "data/raw_pdfs/science_ch11.pdf"
+      },
+      {
+        "chapter_number": 12,
+        "chapter_title": "Beyond Earth",
+        "pdf_path": "data/raw_pdfs/science_ch12.pdf"
+      }
+    ]
+  },
+  "_scope_decision": "2026-07-30: the project is SCIENCE ONLY. Social Science was in the original proposal but is deliberately out of scope, so its empty chapter list below is a decision rather than an oversight. Phase 6 results therefore describe one subject, and the write-up should say so.",
+  "social_science": {
+    "chapters": []
+  }
+}

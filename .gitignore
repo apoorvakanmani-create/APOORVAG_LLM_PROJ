@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------------------
+# NCERT textbook content — MUST NOT be published.
+#
+# NCERT's copyright notice permits downloading for personal use but states that
+# "republication of NCERT textbooks by any other individual or agency is
+# strictly prohibited [and] no agency or individual may make electronic or print
+# copies of these books and redistribute them in any form whatsoever."
+#
+# Everything below is either the textbook itself or verbatim extracts of it.
+# Publishing it in a public repository would be redistribution. See DATA.md for
+# how to regenerate all of it from the official source in a few commands.
+# ---------------------------------------------------------------------------
+
+# The textbooks
+data/raw_pdfs/
+
+# Verbatim extracted prose and the 595 extracted figures
+data/extracted_text/
+data/extracted_images/
+
+# Embedded copies of the same text
+data/vector_db/
+
+# Answers carry a `context` field holding the retrieved textbook passages
+# (~65k characters of NCERT prose across 39 records).
+results/answers_*.jsonl
+results/judged_*.jsonl
+
+# Harvested verbatim from NCERT exercise sections
+eval_set/eval_questions.jsonl
+eval_set/authoring_worksheet.md
+eval_set/rerate_sheet.md
+
+# Rating sheets quote the questions and retrieved context
+eval_set/human_rating_sheet.md
+
+# ---------------------------------------------------------------------------
+# Secrets and logs
+# ---------------------------------------------------------------------------
+# API error messages can echo partial keys; logs are not worth publishing.
+results/*.log
+results/judge_log.txt
+.env
+.env.*
+*.key
+
+# ---------------------------------------------------------------------------
+# Build artefacts and caches
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model weights, should they ever be cached locally
+*.safetensors
+*.bin
+*.pt
+
+# Transient files written by atomic-save helpers
+*.tmp
+*.jsonl.tmp
+
+# The Colab bundle is a rebuildable zip of excluded content
+ncert-tutor-colab.zip
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
